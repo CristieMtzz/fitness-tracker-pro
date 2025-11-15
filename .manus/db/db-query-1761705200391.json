@@ -1,0 +1,9 @@
+{
+  "query": "ALTER TABLE exercises ADD COLUMN description TEXT AFTER videoUrl;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 36txeAXReyq1ojf.root --database a28tAN22fudv9PHvrAPTNH --execute ALTER TABLE exercises ADD COLUMN description TEXT AFTER videoUrl;",
+  "rows": [],
+  "messages": [],
+  "stdout": "",
+  "stderr": "",
+  "execution_time_ms": 501
+}
